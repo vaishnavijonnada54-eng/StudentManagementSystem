@@ -70,8 +70,9 @@ public class StudentManagement {
             obj.marks[i]=sc.nextInt();
         }
         obj.CalculateTotal();
-        obj.CalculateGrade();
+        obj.CalculatePercentage();
         obj.display();
         obj.CalculateGrade();
     }
 }
+
